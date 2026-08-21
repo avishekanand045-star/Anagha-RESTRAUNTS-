@@ -1,0 +1,6 @@
+{
+  "name": "ANAGHA RESTAURANTS",
+  "description": "Premium dining experience near S K M University Main Gate, Dighi, Dumka, Jharkhand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
